@@ -9,7 +9,7 @@
 ---
 
 **CURSO:** Desarrollo Web  
-**Pertenece a:** Wai Chung  
+**Pertenece a:** Wai Chai Chung Castillo  
 **Cédula:** 8-1095-511  
 **Facilitador:** Víctor Samaniego  
 
