@@ -1,0 +1,37 @@
+body { background-color: #fcfcfc; } /* Color de fondo general del sitio */
+
+body { font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, sans-serif; color: #002950; } /* Define la tipografía por defecto de la sección*/
+
+* { margin: 0; padding: 0; box-sizing: border-box; } /* Elimina bordes por defecto de todas las secciones.*/
+
+.navbar { display: flex; gap: 16px; list-style: none; }
+
+.nav-link { color: #ffffff; text-decoration: none; font-weight: bold; }
+
+.btn { background-color: #e8791a; color: #ffffff; border: none; padding: 8px 16px; border-radius: 4px; }
+
+.card { margin-bottom: 12px; padding: 8px; border: 1px solid #e0e0e0; }
+
+#video-player { max-width: 720px; margin: 24px auto; }
+
+#sugeridos { width: 300px; background-color: #eef1f6; padding: 12px; }
+
+#pie { background-color: #1b2a4a; color: #ffffff; padding: 16px; text-align: center; }
+
+#pie a { color: #ffffff; }
+
+h1, h2, h3 { font-family: Arial, sans-serif; color: #1b2a4a; margin-bottom: 8px; }
+
+input[type="search"]:focus, textarea:focus { outline: 2px solid #e8791a; }
+
+img { max-width: 100%; height: auto; display: block; }
+
+.encabezado { max-width: 720px; margin: 24px auto; display: flex; flex-direction: column; align-items: center;}
+
+.encabezado { background-color: #27334b; width: 100%; max-width: none; margin: 0; padding: 24px 0; display: flex; flex-direction: column; align-items: center; } /* Centra el logo, hipervínculos y barra de búsqueda. */
+
+.contenido-pagina { display: flex; justify-content: center; align-items: flex-start; gap: 24px; max-width: 1200px; margin: 24px auto; } /* Permite colocar los sugeridos al costado. */
+
+main { width: 720px; } /* mantiene dimensiones del main (reproductor de video) */
+
+#sugeridos { width: 300px; } /* Mantiene dimensiones de la sección de sugeridos*/
