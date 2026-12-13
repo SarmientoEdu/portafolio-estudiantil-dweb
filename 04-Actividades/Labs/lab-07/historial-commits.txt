@@ -1,0 +1,24 @@
+* 4b7f9ac 2026-10-07 waixchung — Fix merge conflict in bitacora.md
+* 5b767d9 2026-10-07 waixchung — Fix merge conflict in bitacora.md
+* 7d0389d 2026-10-07 waixchung — Update bitacora.md
+*   4d17259 2026-10-07 Benjamin Concepcion Colman — fix: resuelve conflicto de fusion en bitacora.md
+|\  
+| *   b0dcfa1 2026-10-07 waixchung — Merge pull request #2 from waixchung/feature-integrante-a
+| |\  
+| | * beaa695 2026-10-07 Wai Chung — docs: actualiza linea 5 en rama A
+| | * f6e01cc 2026-10-07 Wai Chung — actualiza linea 5 en rama A
+* | | fc1f85e 2026-10-07 Benjamin Concepcion Colman — docs: actualiza linea 5 en rama B
+* | |   eed6828 2026-10-07 Benjamin Concepcion Colman — Merge branch 'feature-integrante-b'
+|\ \ \  
+| |/ /  
+|/| |   
+| * | ad09bc3 2026-10-07 Benjamin Concepcion Colman — actualiza linea 5 en rama B
+| * | 8c06834 2026-10-07 Benjamin Concepcion Colman — Registro de Datos de Integrante B
+* | |   aa29da1 2026-10-07 waixchung — Merge pull request #1 from waixchung/feature-integrante-a
+|\ \ \  
+| |/ /  
+|/| /   
+| |/    
+| * 2bd3f0f 2026-10-07 Wai Chung — registro de datos de integrante A
+|/  
+* 963b1c3 2026-10-07 waixchung — Initial commit
