@@ -1,0 +1,6 @@
+.DS_Store
+docs/.DS_Store
+~$*
+config/config.php
+*.log
+*.sql.bak
