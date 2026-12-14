@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<!-- 2.2.1 Elemento Raíz con idioma -->
+<html lang="es">
+<head>
+    <!-- 2.2.2 Metadatos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- TODO 1: Completa tus datos de autor (Anti-Plagio) -->
+    <meta name="author" content="Benjamín Concepción Colman"> 
+    <meta name="description" content="Portal de Clinica Veterinaria Benji">
+    <meta name="codigo-sesion" content="LAB6-V9S3">
+
+    
+    <title>Clinica Veterinaria Benji</title>
+     <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            /* TODO 2 (Anti-Plagio): Asigna el color según el último dígito de tu cédula */
+            background-color: #e8f8f0; 
+        }
+        </style>
+
+<link rel="stylesheet" href="css/estilos.css">
+    
+</head>
+<body>
+    <script src="js/app.js" defer>
+
+    </script>
+    <noscript>
+        <p>Este sitio web requiere JavaScript para funcionar correctamente. Por favor, habilite JavaScript en su navegador.</p> 
+    </noscript>
+    <header>
+        <h1>Clinica Veterinaria Benji</h1>
+        <p style="color: #2203cf; font-style: italic"> Bienvenidos a nuestra clínica veterinaria, donde cuidamos de tus mascotas con amor y profesionalismo.</p>
+    <a href="#">
+          <img src="img/logo.png" alt="Logo benji" width="120" height="120" loading="lazy">
+    </a>
+    <nav>
+        <ul>
+            <li><a href="#precios">Precios</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#información">Información</a></li>
+            <li><a href="#multimedia">Multimedia</a></li>
+        </ul>
+    </nav>
+    </header>
+<main id="ficha-3781" class="k-b4b8c9"> 
+        <section id="servicios">
+            <h2>Servicios</h2>
+            <p>Ofrecemos una amplia gama de servicios veterinarios para el cuidado de tus mascotas, incluyendo consultas, vacunación, cirugía y más.</p>
+            <article>
+                <h3>Vacunación</h3>
+                <p>aplicamos la vacuna <abbr title="Rabia">Rabia</abbr>, <abbr title="Parvovirus">Parvo. </abbr> 
+                    <mark>Promoción</mark> Valida hasta <time datetime="2023-12-31">31 de diciembre de 2023</time>
+                    <small>Aplican Restricciones</small></p>
+            </article>
+
+            <article>
+                 <h3>Consulta General</h3>
+                 <p>Revisión completa de tu mascota. Como dicen nuestros clientes:
+                 <q>el mejor trato para mi perro</q>. Recomendado por <cite>Revista Mascotas Panamá</cite>.</p>
+            </article>
+            
+            <article>
+                <h3>Cirugía</h3>
+                <p>Realizamos procedimientos quirúrgicos menores y mayores con anestesia segura y monitoreo constante.</p>
+            </article>
+        </section>
+
+        <section id="nosotros">
+            <h2>Nosotros</h2>
+            <p>Somos un equipo de profesionales apasionados por la salud y el bienestar de los animales. Nuestra misión es brindar atención de calidad a todas las mascotas que atendemos.</p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Puedes visitarnos en nuestra clínica o contactarnos a través de nuestro formulario en línea. Estamos aquí para ayudarte con cualquier consulta o emergencia.</p>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Agenda una cita</legend>
+                    <label for="nombre">Nombre del dueño:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required minlength="3" maxlength="50" autocomplete="name"><br><br>
+                    
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required><br><br>
+
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="(XXX) XXX-XXXX" pattern="\(\d{3}\) \d{3}-\d{4}" required><br><br>
+                    
+                    <label for="mascota">Nombre de la mascota:</label>
+                    <input type="text" id="mascota" name="mascota" placeholder="Nombre de tu mascota" required minlength="2" maxlength="30"><br><br>
+
+                    <label for="edad">Edad de la mascota:</label>
+                    <input type="number" id="edad" name="edad" placeholder="Edad en años" min="0" max="30" required><br><br>
+
+                    <label for="fecha">Fecha de la cita:</label>
+                    <input type="date" id="fecha" name="fecha" required><br><br>
+
+                    <label for="hora">Hora de la cita:</label>
+                    <input type="time" id="hora" name="hora" required><br><br>  
+
+                    <p>Tipo de Mascota:</p>
+                    <p>
+                        <input type="radio" id="perro" name="tipo" value="perro" required>
+                        <label for="perro">Perro</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="gato" name="tipo" value="gato" required>
+                        <label for="gato">Gato</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="ave" name="tipo" value="ave" required>
+                        <label for="ave">Ave</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="exotico" name="tipo" value="exotico" required>
+                        <label for="exotico">Animal Exótico</label>
+                    </p>
+
+                    <input type="checkbox" id="notificaciones" name="notificaciones">
+                    <label for="notificaciones">Deseo recibir notificacion sobre mis citas y promociones</label><br><br>
+                    
+                    <label  for="servicio">Servicio Requerido:</label>
+
+                    <select id="servicio" name="servicio" required>
+                        <option value="">Seleccione un servicio</option>
+                        <option value="consulta">Consulta General</option>
+                        <option value="vacunacion">Vacunación</option>
+                        <option value="cirugia">Cirugía Menor</option>
+                        <option value="desparasitacion">Desparasitación</option>
+                        <option value="laboratorio">Examen de Laboratorio</option>
+                        <option value="banio">Baño y Peluquería</option>
+                    </select><br><br>
+
+                    <label for="raza">Raza de la mascota:</label>
+                    <input list="raza" id="raza" name="raza" placeholder="Escribe la raza de tu mascota" required>
+                    <datalist id="raza" name="raza" required>
+                        <option value="">Seleccione una raza</option>
+                        <option value="labrador">Labrador Retriever</option>
+                        <option value="siames">Gato Siamés</option>
+                        <option value="periquito">Periquito</option>
+                        <option value="iguana">Iguana</option>
+                        <option value="otros">Otros</option>
+                    </datalist><br><br>
+
+                    <label for="mensaje">Motivo de la visita:</label><br>
+                    <textarea id="mensaje" name="mensaje" rows="4" cols="50" placeholder="Describe los síntomas o la razón de la visita..." required></textarea><br><br>
+                
+                     <button type="submit">Enviar</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section id="información">
+            <h2>Información de la Clínica</h2>
+            <dl>
+                <dt>Dirección:</dt>
+                <dd>Calle Principal #123 - Bethania, Panamá, Panamá</dd>
+                <dt>Teléfono:</dt>
+                <dd>(+507) 261-4170</dd>
+                <dt>Email:</dt>
+                <dd>info@clinicaBenji.com</dd>
+                <dt>Horario de Atención:</dt>
+                <dd>Lunes a Viernes: 8:00 AM - 6:00 PM<br>Sábados: 9:00 AM - 1:00 PM<br>Domingos: Cerrado</dd>
+                <dt>Mascotas que Atendemos:</dt>
+                <dd>Perros, gatos, aves y animales exóticos</dd>
+            </dl>
+            <details>
+                <summary>Política de Privacidad</summary>
+                <p>En Clínica Veterinaria Benji, nos comprometemos a proteger la privacidad de nuestros clientes y sus mascotas. Toda la información proporcionada será tratada con confidencialidad y no será compartida con terceros sin su consentimiento.</p>
+            </details>        
+        </section>
+        <figure>
+            <img src="img/Arya.jpg" alt="Imagen de la clínica veterinaria" style="max-width: 15%;">
+            <figcaption>Figura 1: Nuestra clínica veterinaria, un lugar seguro y acogedor para tus mascotas.</figcaption>
+        </figure>
+        <figure>
+            <img src="img/gatos.jpg" alt="Imagen de la clínica veterinaria" style="max-width: 15%;">
+            <figcaption>Figura 2: Nuestra clínica veterinaria, tus mascotas se sentiran a gusto.</figcaption>
+        </figure>
+
+        <section id="precios">
+            <h2>Precios de Nuestros Servicios</h2>
+            <p>Ofrecemos precios competitivos por nuestros servicios veterinarios.</p>
+            <table>
+                <caption>Lista de Precios de Servicios Veterinarios</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Servicio</th>
+                        <th scope="col">Duración</th>
+                        <th scope="col">Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Consulta General</td>
+                        <td>15-30 minutos</td>
+                        <td>$30.00</td>
+                    </tr>
+                    <tr>
+                        <td>Vacunación</td>
+                        <td>10-15 minutos</td>
+                        <td>$25.00</td>
+                    </tr>
+                    <tr>
+                        <td>Cirugía Menor</td>
+                        <td>1-2 horas</td>
+                        <td>$150.00</td>
+                    </tr>
+                    <tr>
+                        <td>Desparasitación</td>
+                        <td>15-20 minutos</td>
+                        <td>$20.00</td>
+                    </tr>
+                    <tr>
+                        <td>Examen de Laboratorio</td>
+                        <td>30-60 minutos</td>
+                        <td>$40.00</td>
+                    </tr>
+                    <tr>
+                        <td>Baño y Peluquería</td>  
+                        <td>15-20 minutos</td>
+                        <td>$35.00</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">* Precios sujetos a cambios sin previo aviso.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        
+        <section id="multimedia">
+            <h2>Conoce Nuestra Clínica</h2>
+            
+            <video width="640" height="360" controls>
+                <source src="video/clinicaBenji.mp4" type="video/mp4">
+                Tu navegador no soporta la etiqueta de video.
+            </video>
+
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d31524.52758955235!2d-79.5255231!3d9.0120257!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8faca84f4b5ceaa1%3A0xb3a68f7039af4bf6!2sBENJI%20BETANIA!5e0!3m2!1ses!2spa!4v1790311701442!5m2!1ses!2spa"
+                width="600" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </section>
+        <aside>
+            <h2>Emergencias 24 horas</h2>
+            <p>¿Tu mascota necesita atención urgente? Llámanos al
+               <strong>(+507) 6588-5148</strong>.</p>
+            <p><em>Tip del mes:</em> recuerda desparasitar a tu mascota cada 3 meses.</p>
+        </aside>
+    </main>
+    <footer>
+        <p>&copy; 2026 -BENJAMIN CONCEPCION COLMAN - Clinica Veterinaria Benji. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
