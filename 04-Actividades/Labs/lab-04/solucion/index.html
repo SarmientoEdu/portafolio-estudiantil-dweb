@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ariel Jimenez - 8-1043-1259">
+    <meta name="description" content="MiTube - Plataforma de reproducción de videos">
+    <title>El mejor Club - MiTube</title>
+</head>
+<body>
+
+    <header>
+        <a href="#">
+            <img src="logo.png" alt="Logo de MiTube" width="120">
+        </a>
+
+        <form action="#" role="search">
+            <input type="search" name="q" placeholder="Buscar" required>
+            <button type="submit">Buscar</button>
+        </form>
+
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Suscripciones</a></li>
+                <li><a href="#">Mi biblioteca</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <iframe width="640" height="360"
+                src="https://www.youtube.com/embed/H2Gm8u_2-c8"
+                title="FC Barcelona"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+
+            <h1>Barcelona FC</h1>
+
+            <p>
+                <span>15,320 vistas</span> ·
+                <time datetime="2026-08-20">20 de agosto de 2026</time>
+            </p>
+
+            <div>
+                <img src="avatar.jpg" alt="Avatar del canal" width="48">
+                <p> Barcelona FC</p>
+                <button type="button">Suscribirse</button>
+            </div>
+
+            <p>
+                En este Video podras ver el partido mas reciente de el mejor club del mundo
+            </p>
+        </section>
+
+        <section>
+            <h2>Comentarios</h2>
+
+            <form action="#" id="form-comentario">
+                <label for="comentario">Agregar comentario</label><br>
+                <textarea id="comentario" name="comentario" rows="3"
+                    placeholder="Agrega un comentario público" required></textarea>
+                <button type="submit">Comentar</button>
+            </form>
+
+            <div id="lista-comentarios">
+            <article>
+                <img src="comentario1.jpg" alt="Avatar de Kylian Mbappe" width="40">
+                <p>Kylian Mbappe</p>
+                <time datetime="2026-08-21">21 de agosto de 2026</time>
+                <p>Ojalá nos topemos de nuevo 😈</p>
+            </article>
+
+            <article>
+                <img src="comentario2.jpg" alt="Avatar de MessiLover" width="40">
+                <p>MessiLover</p>
+                <time datetime="2026-08-22">22 de agosto de 2026</time>
+                <p>Se viene la sexta</p>
+            </article>
+
+            <article>
+                <img src="comentario3.jpg" alt="Avatar de Dembele" width="40">
+                <p>Dembele</p>
+                <time datetime="2026-08-23">23 de agosto de 2026</time>
+                <p>El triplete es nuestro</p>
+            </article>
+            </div>
+        </section>
+
+    </main>
+
+    <aside>
+        <h2>Videos sugeridos</h2>
+
+        <article>
+            <a href="https://youtu.be/ftdeWa_ytAA?si=dm7a7bRactLhrnYn">
+                <img src="sugerido1.webp" alt="Miniatura del video: Remontada BARCA-PSG" width="168">
+                <h3>Remontada BARCA-PSG</h3>
+                <p>Barcelona FC</p>
+            </a>
+        </article>
+
+        <article>
+            <a href="https://youtu.be/bq2xItPoJ4g?si=RTYshSSlVKwCzgIa">
+                <img src="sugerido2.jpg" alt="Miniatura del video: BARCA-INTER" width="168">
+                <h3>BARCA-INTER</h3>
+                <p>Barcelona FC</p>
+            </a>
+        </article>
+
+        <article>
+            <a href="https://youtu.be/Hf9pXbnWIK8?si=sYwCQ4BeWE4kw3dE">
+                <img src="sugerido3.jpg" alt="Miniatura del video: Nuestros Hijos" width="168">
+                <h3>Nuestros Hijos</h3>
+                <p>Barcelona FC</p>
+            </a>
+        </article>
+
+        <article>
+            <a href="#">
+                <img src="https://picsum.photos/168/94?7" alt="Miniatura del video: Mejores goles del Barça" width="168">
+                <h3>Mejores goles del Barça</h3>
+                <p>Barcelona FC</p>
+            </a>
+        </article>
+    </aside>
+
+    <footer>
+        <ul>
+            <li><a href="#">Acerca de</a></li>
+            <li><a href="#">Prensa</a></li>
+            <li><a href="#">Copyright</a></li>
+            <li><a href="#">Términos</a></li>
+            <li><a href="#">Privacidad</a></li>
+        </ul>
+        <p>&copy; 2026 MiTube</p>
+    </footer>
+
+    <script>
+        const formComentario = document.getElementById('form-comentario');
+        const listaComentarios = document.getElementById('lista-comentarios');
+        const inputComentario = document.getElementById('comentario');
+
+        formComentario.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const texto = inputComentario.value.trim();
+            if (texto === '') {
+                return;
+            }
+
+            const hoy = new Date();
+            const fechaISO = hoy.toISOString().split('T')[0];
+            const fechaLegible = hoy.toLocaleDateString('es-ES', {
+                day: 'numeric', month: 'long', year: 'numeric'
+            });
+
+            const nuevoComentario = document.createElement('article');
+            nuevoComentario.innerHTML = `
+                <img src="avatar.jpg" alt="Avatar de usuario" width="40">
+                <p>Tú</p>
+                <time datetime="${fechaISO}">${fechaLegible}</time>
+                <p>${texto}</p>
+            `;
+
+            listaComentarios.appendChild(nuevoComentario);
+            inputComentario.value = '';
+        });
+    </script>
+
+</body>
+</html>
