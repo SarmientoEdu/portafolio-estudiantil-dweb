@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Marlon Medina - 8-1042-1751">
+    <meta name="description" content="MJMVIDEOS es un sitio de reproducción de video donde los usuarios pueden ver, comentar y descubrir videos recomendados sobre baloncesto de la NBA.">
+
+    <title>Orlando Magic: mejores jugadas - MJMVIDEOS</title>
+
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f4f6f9; color: #333; line-height: 1.6; }
+
+        header { background-color: #1b365d; color: white; }
+        .header-top { padding: 1.2rem 1.5rem; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+        .header-top img { border-radius: 4px; }
+        .header-top form { display: flex; gap: 0; flex: 1; max-width: 400px; }
+        .header-top input[type="search"] { flex: 1; padding: 8px 12px; border: none; border-radius: 4px 0 0 4px; }
+        .header-top button[type="submit"] { padding: 8px 16px; border: none; background-color: #00a3e0; color: white; border-radius: 0 4px 4px 0; cursor: pointer; font-weight: bold; }
+
+        nav { background-color: #00a3e0; padding: 0.8rem; text-align: center; }
+        nav ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 20px; }
+        nav a { color: white; margin: 0 12px; text-decoration: none; font-weight: bold; }
+
+        .container { display: flex; max-width: 1100px; margin: 20px auto; gap: 20px; padding: 0 15px; }
+        main { flex: 3; background: white; padding: 25px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        aside { flex: 1; background: #eef2f7; padding: 20px; border-radius: 8px; height: fit-content; }
+
+        section + section { margin-top: 30px; border-top: 1px solid #cbd5e1; padding-top: 20px; }
+
+        h1 { color: #1b365d; }
+        h2 { color: #1b365d; border-bottom: 2px solid #00a3e0; padding-bottom: 6px; }
+        h3 { color: #1b365d; }
+
+        iframe { max-width: 100%; border: none; border-radius: 8px; }
+
+        .canal { display: flex; align-items: center; gap: 12px; margin: 15px 0; }
+        .canal img { border-radius: 50%; }
+        .canal button { padding: 8px 16px; border: none; background-color: #00a3e0; color: white; border-radius: 20px; cursor: pointer; font-weight: bold; }
+
+        form textarea { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 5px; font-family: inherit; box-sizing: border-box; }
+        form button[type="submit"] { margin-top: 8px; padding: 8px 16px; border: none; background-color: #1b365d; color: white; border-radius: 5px; cursor: pointer; font-weight: bold; }
+
+        article.comentario { display: flex; gap: 12px; margin: 18px 0; }
+        article.comentario img { border-radius: 50%; }
+
+        .sugerido { display: flex; gap: 10px; margin-bottom: 15px; }
+        .sugerido a { display: flex; gap: 10px; text-decoration: none; color: inherit; }
+        .sugerido img { border-radius: 5px; }
+        .sugerido h3 { margin: 0; font-size: 0.95rem; }
+        .sugerido p { margin: 4px 0 0; font-size: 0.85rem; color: #666; }
+
+        footer { background-color: #1b365d; color: white; text-align: center; padding: 1rem; margin-top: 30px; }
+        footer ul { list-style: none; display: flex; justify-content: center; gap: 15px; padding: 0; margin: 0 0 10px; flex-wrap: wrap; }
+        footer a { color: white; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <a href="#">
+                <img src="https://images.boatsgroup.com/images/1/upload/logo_mjm22.png" alt="Logo de MJMVIDEOS" width="120">
+            </a>
+
+            <form action="#" role="search">
+                <input type="search" name="q" placeholder="Buscar" required>
+                <button type="submit">Buscar</button>
+            </form>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Suscripciones</a></li>
+                <li><a href="#">Mi biblioteca</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main>
+
+            <!-- Sección del reproductor de video -->
+            <section>
+                <iframe width="100%" height="360"
+                    src="https://www.youtube.com/embed/oC3cfWYST9o"
+                    title="Video de ejemplo: Orlando Magic, jugadas destacadas"
+                    allowfullscreen></iframe>
+
+                <h1>Orlando Magic: mejores jugadas de la temporada</h1>
+
+                <p>
+                    <span>22,780 vistas</span> ·
+                    <time datetime="2026-08-20">20 de agosto de 2026</time>
+                </p>
+
+                <div class="canal">
+                    <img src="https://logos-world.net/wp-content/uploads/2020/12/ESPN-Logo-1985-present.jpg" alt="Avatar del canal" width="48">
+                    <p>ESPN</p>
+                    <button type="button">Suscribirse</button>
+                </div>
+
+                <p>
+                    Un repaso a las mejores jugadas del Orlando Magic en la temporada, con anotaciones clave, defensas
+                    destacadas y los momentos que definieron los partidos más importantes del equipo.
+                    Ideal para los aficionados que quieren revivir la acción.
+                </p>
+            </section>
+
+            <section>
+                <h2>Comentarios</h2>
+
+                <form action="#">
+                    <label for="comentario">Agregar un comentario</label><br>
+                    <textarea id="comentario" name="comentario" rows="3" placeholder="Agrega un comentario público..." required></textarea>
+                    <button type="submit">Comentar</button>
+                </form>
+
+                <article class="comentario">
+                    <img src="https://picsum.photos/seed/user1b/40/40" alt="Avatar de Jassir Ortega" width="40">
+                    <div>
+                        <p><strong>Jassir Ortega</strong> · <time datetime="2026-08-21">21 de agosto de 2026</time></p>
+                        <p>Gran temporada para el Magic, se nota la mejora del equipo.</p>
+                    </div>
+                </article>
+
+                <article class="comentario">
+                    <img src="https://picsum.photos/seed/user2b/40/40" alt="Avatar de Maybeth Ortega" width="40">
+                    <div>
+                        <p><strong>Maybeth Ortega</strong> · <time datetime="2026-08-22">22 de agosto de 2026</time></p>
+                        <p>Esa jugada del minuto 3 fue espectacular, gracias por el resumen.</p>
+                    </div>
+                </article>
+
+                <article class="comentario">
+                    <img src="https://picsum.photos/seed/user3b/40/40" alt="Avatar de Alicia Guevara" width="40">
+                    <div>
+                        <p><strong>Alicia Guevara</strong> · <time datetime="2026-08-23">23 de agosto de 2026</time></p>
+                        <p>¿Podrías subir un video con las estadísticas completas del equipo?</p>
+                    </div>
+                </article>
+            </section>
+
+        </main>
+
+        <aside>
+            <h2>Videos sugeridos</h2>
+
+            <article class="sugerido">
+                <a href="#">
+                    <img src="https://wallpaperaccess.com/full/1305378.jpg" alt="Miniatura del video: Análisis táctico del Orlando Magic" width="120">
+                    <div>
+                        <h3>Análisis táctico de los equipos de la NBA</h3>
+                        <p>ESPN</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="sugerido">
+                <a href="#">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.q_H7ABg5XzkRh4xQ6V7vGQHaJH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Miniatura del video: Top 10 canastas de la temporada" width="120">
+                    <div>
+                        <h3>Top 10 mates de la temporada</h3>
+                        <p>ESPN</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="sugerido">
+                <a href="#">
+                    <img src="https://i.ytimg.com/vi/KQJE6L2jk7I/maxresdefault.jpg" alt="Miniatura del video: Entrevista post partido" width="120">
+                    <div>
+                        <h3>Entrevista post partido con el entrenador</h3>
+                        <p>ESPN</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="sugerido">
+                <a href="#">
+                    <img src="https://logos-world.net/wp-content/uploads/2020/05/Orlando-Magic-Logo-2001-2010.png" alt="Miniatura del video: Historia del Orlando Magic" width="120">
+                    <div>
+                        <h3>La historia del Orlando Magic</h3>
+                        <p>ESPN</p>
+                    </div>
+                </a>
+            </article>
+        </aside>
+    </div>
+
+    <footer>
+        <ul>
+            <li><a href="#">Acerca de</a></li>
+            <li><a href="#">Prensa</a></li>
+            <li><a href="#">Copyright</a></li>
+            <li><a href="#">Términos</a></li>
+            <li><a href="#">Privacidad</a></li>
+        </ul>
+        <p>&copy; 2026 MJMVIDEOS</p>
+    </footer>
+
+</body>
+</html>
