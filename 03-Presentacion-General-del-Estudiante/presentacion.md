@@ -1,12 +1,15 @@
 # Presentación General del Estudiante
 
-## Descripción personal
-(Adjunta aquí tu foto reciente)
+![Foto de Marlon Medina](foto.png)
 
-- **Nombre completo:**
-- **Hobbies o pasatiempos:**
-- **¿Quién soy?:**
+**Nombre completo:** Marlon Medina
 
-## Mis expectativas del curso
-- **¿Qué espero aprender en Desarrollo Web?:**
-- **Objetivos y expectativas de aprendizaje:**
+**Universidad y carrera:** Universidad Tecnológica de Panamá, Licenciatura en Ciberseguridad
+
+## Hobbies
+
+Me gusta ver películas y escuchar música.
+
+## Expectativas del curso
+
+Como estudiante de Ciberseguridad, esperaba aprender a construir aplicaciones web robustas desde cero, entendiendo su arquitectura y sus principales componentes. También esperaba identificar de primera mano las vulnerabilidades más comunes en el código para dominar mecanismos de defensa y prácticas de programación segura.

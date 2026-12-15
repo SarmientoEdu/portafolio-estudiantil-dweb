@@ -1,6 +1,9 @@
-# Reflexión Parcial 01 (Oral)
+# Parcial 1 (oral) - Reflexión
 
-- **Nota aproximada obtenida:**
-- **Temas que dominé:**
-- **Temas que no dominé:**
-- **¿Qué podría haber hecho diferente para mejorar esta nota?**
+**Nota aproximada:** --------------------------------------------
+
+**Temas que dominé:** La estructura de una página con HTML5 y cómo funciona la web (cliente y servidor).
+
+**Temas que no dominé:** Algunos detalles de CSS que no recordé al momento de explicar.
+
+**Qué habría hecho diferente:** Repasar en voz alta antes del parcial, porque explicar oralmente es distinto a solo programar.

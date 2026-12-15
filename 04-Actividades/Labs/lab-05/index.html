@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Marlon Medina - 8-1042-1751">
+    <meta name="description" content="MJMVIDEOS es un sitio de reproducción de video donde los usuarios pueden ver, comentar y descubrir videos recomendados sobre baloncesto de la NBA.">
+
+    <title>Orlando Magic: mejores jugadas - MJMVIDEOS</title>
+
+    <!-- Parte 2, Paso 3: integración EXTERNA (única forma activa) -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header id="cabecera">
+        <div class="header-top">
+            <a href="#">
+                <img class="logo" src="https://images.boatsgroup.com/images/1/upload/logo_mjm22.png" alt="Logo de MJMVIDEOS" width="120">
+            </a>
+
+            <form class="form-buscar" action="#" role="search">
+                <input type="search" name="q" placeholder="Buscar" required>
+                <button type="submit" class="btn">Buscar</button>
+            </form>
+        </div>
+
+        <!-- Parte 4, Paso 1: clase en el nav y en cada enlace -->
+        <nav class="navbar">
+            <a class="nav-link" href="#">Inicio</a>
+            <a class="nav-link" href="#">Suscripciones</a>
+            <a class="nav-link" href="#">Mi biblioteca</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main>
+
+            <!-- Parte 5, Paso 1: id único para el reproductor -->
+            <section id="video-player">
+                <iframe width="100%" height="360"
+                    src="https://www.youtube.com/embed/oC3cfWYST9o"
+                    title="Video de ejemplo: Orlando Magic, jugadas destacadas"
+                    allowfullscreen></iframe>
+
+                <h1>Orlando Magic: mejores jugadas de la temporada</h1>
+
+                <p class="meta">
+                    <span>22,780 vistas</span> ·
+                    <time datetime="2026-08-20">20 de agosto de 2026</time>
+                </p>
+
+                <div class="canal">
+                    <img class="avatar" src="https://logos-world.net/wp-content/uploads/2020/12/ESPN-Logo-1985-present.jpg" alt="Avatar del canal" width="48">
+                    <p>ESPN</p>
+                    <!-- Parte 4, Paso 4: misma clase .btn reutilizada -->
+                    <button type="button" class="btn">Suscribirse</button>
+                </div>
+
+                <p>
+                    Un repaso a las mejores jugadas del Orlando Magic en la temporada, con anotaciones clave, defensas
+                    destacadas y los momentos que definieron los partidos más importantes del equipo.
+                    Ideal para los aficionados que quieren revivir la acción.
+                </p>
+            </section>
+
+            <section id="comentarios">
+                <h2>Comentarios</h2>
+
+                <form class="form-comentario" action="#">
+                    <label for="comentario">Agregar un comentario</label>
+                    <textarea id="comentario" name="comentario" rows="3" placeholder="Agrega un comentario público..." required></textarea>
+                    <button type="submit" class="btn">Comentar</button>
+                </form>
+
+                <article class="comentario">
+                    <img class="avatar" src="https://picsum.photos/seed/user1b/40/40" alt="Avatar de Jassir Ortega" width="40">
+                    <div>
+                        <p><strong>Jassir Ortega</strong> · <time datetime="2026-08-21">21 de agosto de 2026</time></p>
+                        <p>Gran temporada para el Magic, se nota la mejora del equipo.</p>
+                    </div>
+                </article>
+
+                <article class="comentario">
+                    <img class="avatar" src="https://picsum.photos/seed/user2b/40/40" alt="Avatar de Maybeth Ortega" width="40">
+                    <div>
+                        <p><strong>Maybeth Ortega</strong> · <time datetime="2026-08-22">22 de agosto de 2026</time></p>
+                        <p>Esa jugada del minuto 3 fue espectacular, gracias por el resumen.</p>
+                    </div>
+                </article>
+
+                <article class="comentario">
+                    <img class="avatar" src="https://picsum.photos/seed/user3b/40/40" alt="Avatar de Alicia Guevara" width="40">
+                    <div>
+                        <p><strong>Alicia Guevara</strong> · <time datetime="2026-08-23">23 de agosto de 2026</time></p>
+                        <p>¿Podrías subir un video con las estadísticas completas del equipo?</p>
+                    </div>
